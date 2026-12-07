@@ -1,0 +1,10 @@
+{
+  "name": "diagramming",
+  "version": "1.0.0",
+  "description": "Crea diagrammi, importa formati esistenti ed esporta immagini e documenti.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Diagramming",
+    "category": "Creativity"
+  }
+}

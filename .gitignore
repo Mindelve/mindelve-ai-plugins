@@ -1,0 +1,5 @@
+# Skill personali disponibili solo su questa macchina.
+/personal/
+
+# Cache dei controlli Python.
+__pycache__/

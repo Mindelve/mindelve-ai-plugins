@@ -1,0 +1,10 @@
+{
+  "name": "design-taste-frontend",
+  "version": "1.0.0",
+  "description": "Art direction e verifica in browser per pagine, applicazioni e interfacce frontend.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Design Taste Frontend",
+    "category": "Creativity"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "impeccable",
+  "version": "1.0.0",
+  "description": "Progetta, verifica e rifinisce interfacce frontend con gli strumenti Impeccable.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Impeccable",
+    "category": "Developer Tools"
+  }
+}

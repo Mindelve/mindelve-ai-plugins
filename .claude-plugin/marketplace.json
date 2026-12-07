@@ -1,0 +1,39 @@
+{
+  "name": "company-ai-marketplace",
+  "description": "Catalogo di plugin per Codex e Claude Code.",
+  "owner": {
+    "name": "Company AI Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "engineering",
+      "source": "./plugins/engineering",
+      "description": "Review, debugging, test, architettura, frontend e passaggi di consegne per chi sviluppa."
+    },
+    {
+      "name": "marketing",
+      "source": "./plugins/marketing",
+      "description": "Brand discovery, contesto prodotto, scrittura e revisione del copy e psicologia del marketing."
+    },
+    {
+      "name": "operations",
+      "source": "./plugins/operations",
+      "description": "Trasforma appunti e richieste in attività strutturate pronte per Notion."
+    },
+    {
+      "name": "diagramming",
+      "source": "./plugins/diagramming",
+      "description": "Crea diagrammi, importa formati esistenti ed esporta immagini e documenti."
+    },
+    {
+      "name": "design-taste-frontend",
+      "source": "./plugins/design-taste-frontend",
+      "description": "Art direction e verifica in browser per pagine, applicazioni e interfacce frontend."
+    },
+    {
+      "name": "impeccable",
+      "source": "./plugins/impeccable",
+      "description": "Progetta, verifica e rifinisce interfacce frontend con gli strumenti Impeccable."
+    }
+  ]
+}

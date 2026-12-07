@@ -1,0 +1,10 @@
+{
+  "name": "operations",
+  "version": "1.0.0",
+  "description": "Trasforma appunti e richieste in attività strutturate pronte per Notion.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Operations",
+    "category": "Productivity"
+  }
+}
