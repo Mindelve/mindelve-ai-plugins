@@ -21,6 +21,13 @@ Catalogo di plugin riutilizzabili in Codex e Claude Code. Ogni Skill ha una sola
 
 Se il repository è privato, assicurati di avere accesso in lettura su GitHub.
 
+## Installazione in VS Code
+
+1. Nel pannello dell’estensione Claude Code in VS Code, digita `/plugins` per aprire **Manage Plugins**.
+2. Nella terza scheda, **Marketplaces**, inserisci `Mindelve/mindelve-ai-plugins` nel campo di testo e fai clic su **Add**.
+3. Torna alla scheda **Plugins**, cerca `engineering` e fai clic su **Install**.
+4. Seleziona **Install for you** per usare Engineering in tutti i tuoi progetti. L’installazione rende disponibili tutte le Skill incluse nella versione installata del plugin. Per provare TDD, digita `/engineering:tdd` nel pannello di Claude Code.
+
 ## Documentazione
 
 - [Installazione, aggiornamento e rollback](docs/installation.md)
