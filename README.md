@@ -2,14 +2,14 @@
 
 Catalogo di plugin riutilizzabili in Codex e Claude Code. Ogni Skill ha una sola sorgente in `plugins/<plugin>/skills/<nome>/`. I due cataloghi puntano agli stessi pacchetti.
 
-| Plugin | Cosa include |
-|---|---|
-| [Engineering](plugins/engineering/) | Review, diagnosi, test, architettura, frontend design e handoff |
-| [Marketing](plugins/marketing/) | Brand discovery, contesto prodotto, copy e psicologia del marketing |
-| [Operations](plugins/operations/) | Preparazione di attività per Notion |
-| [Diagramming](plugins/diagramming/) | Creazione, import ed export di diagrammi |
-| [Design Taste Frontend](plugins/design-taste-frontend/) | Art direction e ispezione in browser |
-| [Impeccable](plugins/impeccable/) | Progettazione e audit di interfacce tramite il motore Impeccable |
+| README del plugin | Cosa include | Skill |
+|---|---|---:|
+| [Engineering](plugins/engineering/README.md) | Review, diagnosi, test, architettura, frontend design e handoff | 14 |
+| [Marketing](plugins/marketing/README.md) | Strategia, contenuti, SEO, campagne, conversione, analytics e vendite | 54 |
+| [Operations](plugins/operations/README.md) | Preparazione di attività per Notion | 1 |
+| [Diagramming](plugins/diagramming/README.md) | Creazione, import ed export di diagrammi | 1 |
+| [Design Taste Frontend](plugins/design-taste-frontend/README.md) | Art direction e ispezione in browser | 1 |
+| [Impeccable](plugins/impeccable/README.md) | Progettazione e audit di interfacce tramite il motore Impeccable | 1 |
 
 ## Installazione in Claude Code
 
@@ -20,6 +20,19 @@ Catalogo di plugin riutilizzabili in Codex e Claude Code. Ogni Skill ha una sola
 5. Apri una nuova sessione in **Code** con lo stesso account Claude. Per verificare Engineering, prova `/engineering:tdd`.
 
 Se il repository è privato, assicurati di avere accesso in lettura su GitHub.
+
+### Da una copia locale su Windows
+
+Apri PowerShell nella cartella del repository che contiene `.claude-plugin/marketplace.json`. Con la CLI di Claude Code disponibile, esegui:
+
+```powershell
+claude plugin marketplace add (Get-Location).Path
+claude plugin install engineering@company-ai-marketplace --scope user
+```
+
+Il primo comando registra il catalogo dalla cartella locale. Il secondo installa Engineering per il tuo utente. Per provare l’installazione, apri una nuova sessione di Claude Code e digita `/engineering:tdd`. Per installare un altro plugin, sostituisci `engineering` con il suo nome.
+
+La schermata **Aggiungi connettore personalizzato** è riservata ai server MCP remoti.
 
 ## Installazione in VS Code
 

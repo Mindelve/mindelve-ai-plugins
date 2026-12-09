@@ -1,7 +1,7 @@
 {
   "name": "marketing",
-  "version": "1.0.0",
-  "description": "Brand discovery, contesto prodotto, scrittura e revisione del copy e psicologia del marketing.",
+  "version": "1.1.0",
+  "description": "Skill per strategia di marketing, contenuti, SEO, campagne, conversione, analytics e vendite.",
   "skills": "./skills/",
   "interface": {
     "displayName": "Marketing",

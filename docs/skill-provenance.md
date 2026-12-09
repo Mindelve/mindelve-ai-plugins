@@ -10,3 +10,7 @@ Alla migrazione, i 21 hash non vuoti delle Skill presenti coincidevano con la so
 | `product-marketing` | Presente nello snapshot iniziale |
 
 `frontend-design` conserva la licenza Apache 2.0 inclusa nella propria directory. Il frontmatter di `diagram-design` e `ponytail` dichiara MIT. Prima di distribuire i pacchetti, verifica condizioni e attribuzioni per le revisioni e gli asset di terze parti in uso.
+
+## Marketing 1.1.0
+
+L'aggiornamento aggiunge 49 skill e aggiorna `copy-editing`, `copywriting`, `marketing-psychology` e `product-marketing`. `link-building` rimanda alle guide d'integrazione nell'upstream e `site-architecture` mostra il percorso di esempio come testo. I file aggiornati riportano le versioni delle singole skill nel frontmatter. Le fonti nei file di Marketing rimandano al progetto upstream, che pubblica il codice con licenza MIT. Restano da confermare il commit di origine dell'importazione e le altre differenze rispetto a quella revisione. [Sorgente upstream](https://github.com/coreyhaines31/marketingskills) · [Licenza upstream](https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE)
